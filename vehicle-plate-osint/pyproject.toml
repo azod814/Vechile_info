@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vehicle-plate-osint"
+version = "0.1.0"
+description = "Kali-friendly OSINT helper for vehicle license plates"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Your Name" }]
+dependencies = []
+
+[project.scripts]
+plate-osint = "vehicle_plate_osint.cli:main"
